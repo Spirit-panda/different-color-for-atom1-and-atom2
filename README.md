@@ -105,8 +105,10 @@ endprogram main
 
 
 
+filename: inpmom.dat
+#
+restart.tbcro300.out
 
-        
 
 
 
